@@ -1,0 +1,38 @@
+{
+  "_note": "Add new events to 'upcoming'. Move them to the top of 'past' once they have happened. Dates are YYYY-MM-DD; 'end' is optional for multi-day events.",
+  "upcoming": [],
+  "past": [
+    {
+      "date": "2025-05-03",
+      "title": "14th Annual Hudson Children's Book Festival",
+      "place": "Columbia-Greene Community College, Hudson, NY",
+      "url": "https://hudsonchildrensbookfestival.org"
+    },
+    {
+      "date": "2025-01-25",
+      "title": "Queer Mythology author event",
+      "place": "Northshire Bookstore, Saratoga Springs, NY"
+    },
+    {
+      "date": "2024-11-16",
+      "title": "Author talk, in conversation with Bodie Brizendine",
+      "place": "The Chatham Bookstore, Chatham, NY"
+    },
+    {
+      "date": "2024-11-01",
+      "title": "Día de los Muertos celebration",
+      "place": "Earthworld Comics, Albany, NY"
+    },
+    {
+      "date": "2024-10-17",
+      "end": "2024-10-20",
+      "title": "New York Comic Con",
+      "place": "New York, NY"
+    },
+    {
+      "date": "2024-10-06",
+      "title": "Queer Mythology book launch, reading and Q&A",
+      "place": "Lofty Pigeon Books, Kensington, Brooklyn, NY"
+    }
+  ]
+}
