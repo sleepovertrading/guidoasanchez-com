@@ -139,6 +139,17 @@ def build_site():
         target = dist / folder / "index.html"
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(page, encoding="utf-8")
+    meta, body = split_front(read(SRC / "pages" / "404.html"))
+    page = (
+        base.replace("{{TITLE}}", html.escape(meta["title"]))
+        .replace("{{DESCRIPTION}}", html.escape(meta["description"], quote=True))
+        .replace('<link rel="canonical" href="https://www.guidoasanchez.com{{PATH}}">', '<meta name="robots" content="noindex">')
+        .replace("{{PATH}}", meta["path"])
+        .replace("{{HEADER}}", header)
+        .replace("{{FOOTER}}", footer)
+        .replace("{{BODY}}", body)
+    )
+    (dist / "404.html").write_text(fill(page, link, "/assets/", pdf), encoding="utf-8")
     print("built", dist)
 
 
