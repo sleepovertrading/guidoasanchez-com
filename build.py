@@ -120,6 +120,8 @@ def build_site():
     shutil.rmtree(dist, ignore_errors=True)
     dist.mkdir()
     copy_assets(dist / "assets", with_pdfs=True)
+    if (ROOT / "static" / "files").exists():  # standalone downloads, served at /files/
+        shutil.copytree(ROOT / "static" / "files", dist / "files")
     folders = {key: folder for key, _, folder in PAGES}
     link = lambda k: "/" + (folders[k] + "/" if folders[k] else "")
     pdf = lambda n: "/assets/lessons/" + n
